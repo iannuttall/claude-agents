@@ -4,15 +4,35 @@ This repository contains custom agents for Claude Code.
 
 ## Installation
 
-### For Project-Specific Use
+### One-Command Setup (Recommended)
+
+**For Project-Specific Use:**
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/iannuttall/claude-agents/main/install.sh | bash
+```
+
+**For Global Use (All Projects):**
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/iannuttall/claude-agents/main/install.sh | bash -s -- -g
+```
+
+### Manual Installation
+
+#### For Project-Specific Use
+
 Copy the agents to your project's `.claude/agents/` directory:
+
 ```bash
 mkdir -p .claude/agents
 cp agents/*.md .claude/agents/
 ```
 
-### For Global Use (All Projects)
+#### For Global Use (All Projects)
+
 Copy the agents to your user's Claude directory:
+
 ```bash
 mkdir -p ~/.claude/agents
 cp agents/*.md ~/.claude/agents/
