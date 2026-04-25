@@ -20,6 +20,7 @@ cp agents/*.md ~/.claude/agents/
 
 ## Available Agents
 
+- **ai-content-editor**: Pre-publication quality pass — strips AI writing patterns using unslop, then applies editorial review
 - **code-refactorer**: Code refactoring assistance
 - **content-writer**: Content writing assistance
 - **frontend-designer**: Frontend design assistance
@@ -27,6 +28,7 @@ cp agents/*.md ~/.claude/agents/
 - **project-task-planner**: Project planning and task breakdown
 - **security-auditor**: Security audit assistance
 - **vibe-coding-coach**: Coding guidance and coaching
+- **visual-asset-generator**: Production-ready visual assets (app icons, OG images, logos) via prompt-to-asset MCP (30+ image models)
 
 ## Usage
 
