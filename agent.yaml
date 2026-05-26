@@ -1,0 +1,38 @@
+spec_version: "0.1.0"
+name: claude-agents
+version: 1.0.0
+description: >
+  A curated collection of seven specialized Claude Code sub-agents — each a focused
+  expert persona with its own system prompt, tools, and scope. Agents cover: code
+  refactoring, content writing, frontend design architecture, PRD authoring, project
+  task planning, security auditing, and vibe-coding coaching. Install globally or
+  per-project and Claude Code automatically invokes the right expert for the task.
+author: iannuttall
+license: MIT
+
+model:
+  preferred: anthropic:claude-sonnet-4-6
+  constraints:
+    temperature: 0.3
+
+skills:
+  - code-refactorer
+  - content-writer
+  - frontend-designer
+  - prd-writer
+  - project-task-planner
+  - security-auditor
+  - vibe-coding-coach
+
+runtime:
+  max_turns: 50
+
+compliance:
+  risk_tier: standard
+  supervision:
+    human_in_the_loop: destructive
+    kill_switch: true
+  recordkeeping:
+    audit_logging: false
+  data_governance:
+    pii_handling: redact
