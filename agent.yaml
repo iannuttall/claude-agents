@@ -1,0 +1,34 @@
+spec_version: "0.1.0"
+name: claude-agents
+version: 1.0.0
+description: >
+  A curated collection of seven specialist Claude Code subagents covering
+  the full software-development lifecycle: code refactoring, content writing,
+  frontend design, PRD authoring, project task planning, security auditing,
+  and vibe-driven (vision-first) app coaching. Each subagent ships as a
+  portable Markdown file that Claude Code auto-discovers from
+  `.claude/agents/` (project-scoped) or `~/.claude/agents/` (global).
+license: MIT
+model:
+  preferred: anthropic:claude-sonnet-4-6
+skills:
+  - name: code-refactorer
+    description: Improves code structure, readability, and maintainability without changing functionality.
+  - name: content-writer
+    description: Creates compelling articles, blog posts, and direct-response copy at an 8th-grade reading level.
+  - name: frontend-designer
+    description: Converts design mockups and wireframes into detailed component specs and design-system documentation.
+  - name: prd-writer
+    description: Generates comprehensive Product Requirements Documents from user goals and feature descriptions.
+  - name: project-task-planner
+    description: Analyses a PRD and produces a full, phase-ordered development task checklist.
+  - name: security-auditor
+    description: Performs enterprise-grade security audits and produces a prioritised vulnerability report with remediation checklists.
+  - name: vibe-coding-coach
+    description: Translates visual references and high-level "vibes" into working applications via collaborative conversation.
+runtime:
+  max_turns: 80
+compliance:
+  risk_tier: standard
+  supervision:
+    human_in_the_loop: none
